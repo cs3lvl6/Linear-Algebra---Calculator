@@ -6,7 +6,7 @@
 <title>Linear Algebra – Calculator Practice (Casio fx-991EX)</title>
 <style>
   :root {
-    --bg: #ffffff;
+    --bg: #d7dbe0;
     --card: #ffffff;
     --text: #0f172a;
     --muted: #475569;
